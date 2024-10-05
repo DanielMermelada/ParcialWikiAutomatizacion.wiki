@@ -1,4 +1,4 @@
-** Bienvenido a la Wiki lector.**
+**Bienvenido a la Wiki lector.**
 
 Este proyecto tiene como objetivo diseñar e implementar un sistema de automatización para el proceso de riego por surcos en la empresa AgroSurcos S.A, ubicada en el municipio de Chía. La empresa se dedica a la producción agrícola, enfrentando actualmente retos significativos debido a la sequía y medidas de racionamiento de agua en la región.
 
