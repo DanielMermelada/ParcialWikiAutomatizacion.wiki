@@ -8,10 +8,10 @@ En las pestañas posteriores encontrará la información dividida en los entrega
 
 Acá una recapitulación de los mismos:
 
-_ Implementar la automatización utilizando PLC, sensores y actuadores._
+_Implementar la automatización utilizando PLC, sensores y actuadores._
 
-_ Desarrollar una interfaz HMI que permita el control del sistema y la respuesta a emergencias, incluyendo la visualización en tiempo real del estado de los sensores y actuadores._
+_Desarrollar una interfaz HMI que permita el control del sistema y la respuesta a emergencias, incluyendo la visualización en tiempo real del estado de los sensores y actuadores._
 
-_ Utilizar la plataforma CODESYS para la programación del sistema, empleando lógica escalera (Ladder Logic) y un control por tiempo._
+_Utilizar la plataforma CODESYS para la programación del sistema, empleando lógica escalera (Ladder Logic) y un control por tiempo._
 
-_ Probar el sistema mediante un prototipo funcional programado con OpenPLC que demuestre la mejora en la gestión del riego._
+_Probar el sistema mediante un prototipo funcional programado con OpenPLC que demuestre la mejora en la gestión del riego._
