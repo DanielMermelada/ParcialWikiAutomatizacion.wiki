@@ -45,6 +45,11 @@ Séptima sección: Circuito para HMI [Linea 6]
 
 Este solo cumple la función de mostrar la señal opuesta al estado del río.
 
+Octava sección: Errores y excepciones
+
+El sistema maneja todo tipo de error para que no se afecte la lógica del mundo real, ej; si baja el rio en cualquier momento se interrumpe de forma automática para que no se siga llenando hasta que el rio vuelva a su estado ideal.
+También se evita que se inicie el sistema si ya están llenos los surcos, lo qu evita cualquier tipo de overflow.
+
 Sección adicional: Variable de pausa .GVL.Comp
 
 La variable .GVL.Comp, presente en todas la linea de 1 a 4 (proceso principal) es una variable de pausa para pausar el circuito en cualquier momento sin reiniciar su estado o perder información.
@@ -56,3 +61,5 @@ La variable .GVL.Comp, presente en todas la linea de 1 a 4 (proceso principal) e
 El uso de los temporizadores es haciendo que cuenten hasta 5 segundos (T#5S) para actualizar el estado, ya que hay 3 de ellos, se suma a 15 segundos totales, esto significa que los surcos se llenan a 1cm por segundo.
 
 ![imagen](https://github.com/user-attachments/assets/510ebe6c-6693-4735-b806-dff1fd06a830)
+
+**En resumidas cuentas, esta es la lógica que explica el funcionamiento y la posterior aplicación al HMI.**
