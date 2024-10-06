@@ -82,10 +82,10 @@ También se han definido dos LEDs rojos que notifican de comportamientos no dese
 **7. Botón de pausa/stop:**
 Para pausar el proceso se ha creado un botón de stop que modifica .GVL.Comp, esta se encuentra representada por una animación con el ícono de pausa y play.
 
-**Error de sobrellenado:**
+**Corriendo:**
 
 ![imagen](https://github.com/user-attachments/assets/7ff3bc74-70bd-44b8-9aee-972a40bb03bc)
 
-**Error de sobrellenado:**
+**En pausa:**
 
 ![imagen](https://github.com/user-attachments/assets/84f44525-38e0-4378-8ba1-b8d252f06378)
