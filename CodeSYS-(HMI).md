@@ -33,3 +33,25 @@ Para la condición de la altura del río (80cm) se ha creado una animación, med
 **Variables:**
 
 ![imagen](https://github.com/user-attachments/assets/3a85ff1a-f83c-4b19-b952-419c67877bb4)
+
+**3. Animaciones de llenado de surcos:**
+Para mostrar al gerente el llenado de los surcos de diseñaron un total de 4 estados (vacio, 5cm, 10cm y 15cm) que muestran el llenado de forma comprensible a través del tiempo (1cm por segundo). Estas animaciones están acompañadas de LEDs con una respectiva leyenda que señala el nivel actual de agua. Las animaciones están asociadas cada una a los estados de salida de los temporizadores de la lógica (.GVL.Low, .GVL.Med y .GVL.Todo) y se encargan de mostrar y esconder los elementos gráficos de acuerdo al estado activo por medio de la función de color neutro y color de activación.
+
+**Surco en 5cm:**
+
+![imagen](https://github.com/user-attachments/assets/b77f95ae-c6b6-4b00-990d-6b3cf519edec)
+
+**Surco en 10cm:**
+
+![imagen](https://github.com/user-attachments/assets/1cca7bde-401d-4081-a93a-4d5be9bb86b6)
+
+**Surco en 15cm:**
+
+![imagen](https://github.com/user-attachments/assets/76ee05bb-3998-41e6-b806-855a6c62765c)
+
+**Ejemplo de uso de variables para cambio de color:**
+
+![imagen](https://github.com/user-attachments/assets/a4d68bdb-45fc-4f9e-90fa-707767a43e8f)
+
+**4. Animación de río:**
+Para la condición de la altura del río (80cm) se ha creado una animación, medidor y LED de activación que se activan con la variable de .GVL.Rio, la animación muestra el estado del rio y da una representación clara de cuando supera el umbral mínimo.
