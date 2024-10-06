@@ -1,3 +1,15 @@
-CodeSYS.
+**HMI para comprensión del cliente en CodeSYS.**
+
+Para que el gerente pueda comprender el funcionamiento y revise el flujo del sistema se ha diseñado una interfaz gráfica interactiva utilizando el diagrama lógico ya explicado en la sección de CodeSYS (Lógica) de la WIKI.
+
+_A continuación se muestra la imagen del sistema en estado neutro._
 
 ![imagen](https://github.com/user-attachments/assets/b078b0aa-a5bf-49ee-85a9-0857ceb7e9eb)
+
+Para la explicación se mostrarán las distintas partes del sistema y como han sido asociadas a variables para sus animaciones.
+
+**1. Animación de compuertas y LEDs:**
+Para las compuertas se ha realizado una animación de apertura y cierre dependiente de las variables .GVL.Llena y .GVL.Rio, que aseguran que no estén abiertas por error en caso de que el río no cumpla con las condiciones y que no se mantengan abiertas tras estar lleno el surco.
+
+![imagen](https://github.com/user-attachments/assets/fe3266f7-2084-43a6-b7d4-a0cd620b3503)
+![imagen](https://github.com/user-attachments/assets/4ab9ce6b-9e11-452d-b003-bc39d10d1442)
