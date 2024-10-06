@@ -11,5 +11,7 @@ Para la explicación se mostrarán las distintas partes del sistema y como han s
 **1. Animación de compuertas y LEDs:**
 Para las compuertas se ha realizado una animación de apertura y cierre dependiente de las variables .GVL.Llena y .GVL.Rio, que aseguran que no estén abiertas por error en caso de que el río no cumpla con las condiciones y que no se mantengan abiertas tras estar lleno el surco.
 
+Variables:
 ![imagen](https://github.com/user-attachments/assets/fe3266f7-2084-43a6-b7d4-a0cd620b3503)
+Animación de apertura:
 ![imagen](https://github.com/user-attachments/assets/4ab9ce6b-9e11-452d-b003-bc39d10d1442)
