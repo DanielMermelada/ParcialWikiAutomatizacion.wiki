@@ -89,3 +89,10 @@ Para pausar el proceso se ha creado un botón de stop que modifica .GVL.Comp, es
 **En pausa:**
 
 ![imagen](https://github.com/user-attachments/assets/84f44525-38e0-4378-8ba1-b8d252f06378)
+
+**8. Panel de control:**
+Por último se tiene el panel de control del HMI que tiene el botón de un solo click de inicio .GVL.Start, el switch de pausa .GVL.Comp y el botón de drenado .GVL.Stop.
+
+**Panel:**
+
+![imagen](https://github.com/user-attachments/assets/83f8c09d-c1f7-4a7e-8ec7-edd8ba041c75)
