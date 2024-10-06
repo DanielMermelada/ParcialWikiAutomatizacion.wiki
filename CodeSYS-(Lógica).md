@@ -14,26 +14,26 @@ Primera sección: Inicio del sistema (.GVL.Llena) [Linea 1]
 
 Segunda sección: Control de "(.GVL.Low)" [Linea 2]
 
-Condiciones de activación: Diferente a la primera sección, este nivel depende de que el interruptor .GVL.Rio y .GVL.Llena (que es el previo) estén activos, por lo que depende se que todas la variables estén en correcta función y el río no baje de los 80cm. Sumado a ello tanto .GVL.Stop como .GVL.Comp que son el drenado y la pausa respectivamente deben estar cerrados (botones sin oprimir) para que el sistema prosiga con normalidad, en caso de que el drenado se oprima se reinicia el proceso y el de la pausa lo mantiene en ese estado (por eso se ven estas condiciones en ambos lados del temporizador TON).
+**Condiciones de activación:** Diferente a la primera sección, este nivel depende de que el interruptor .GVL.Rio y .GVL.Llena (que es el previo) estén activos, por lo que depende se que todas la variables estén en correcta función y el río no baje de los 80cm. Sumado a ello tanto .GVL.Stop como .GVL.Comp que son el drenado y la pausa respectivamente deben estar cerrados (botones sin oprimir) para que el sistema prosiga con normalidad, en caso de que el drenado se oprima se reinicia el proceso y el de la pausa lo mantiene en ese estado (por eso se ven estas condiciones en ambos lados del temporizador TON).
 Temporizador: Se utiliza otro temporizador TON denominado .GVL.TimeUno, que regula el tiempo antes de avanzar a la siguiente etapa.
 Condiciones finales: Cuando el temporizador concluye, la salida correspondiente a .GVL.Low se activa, lo que significa que el sistema ha pasado al nivel bajo de agua (5cm).
 
 Tercera sección: Control de "(.GVL.Med)" [Linea 3]
 
-Condiciones de activación: Es igual a la etapa previa, pero depende de que la bobina de set .GVL.Low ya esté activa para continuar. Tanto .GVL.Stop como .GVL.Comp que son el drenado y la pausa respectivamente deben estar cerrados (botones sin oprimir) para que el sistema prosiga con normalidad, en caso de que el drenado se oprima se reinicia el proceso y el de la pausa lo mantiene en ese estado (por eso se ven estas condiciones en ambos lados del temporizador TON).
+**Condiciones de activación:** Es igual a la etapa previa, pero depende de que la bobina de set .GVL.Low ya esté activa para continuar. Tanto .GVL.Stop como .GVL.Comp que son el drenado y la pausa respectivamente deben estar cerrados (botones sin oprimir) para que el sistema prosiga con normalidad, en caso de que el drenado se oprima se reinicia el proceso y el de la pausa lo mantiene en ese estado (por eso se ven estas condiciones en ambos lados del temporizador TON).
 Temporizador: El temporizador TON llamado .GVL.TimeDos controla el paso final.
 Condiciones finales: Cuando el temporizador llega a su tiempo definido, la señal .GVL.Med se activa, lo que indica que el proceso ha completado la etapa media.
 
 
 Cuarta sección: Control de "(.GVL.Todo)" [Linea 4]
 
-Condiciones de activación: Es igual a la etapa previa, pero depende de que la bobina de set .GVL.Med ya esté activa para continuar. Tanto .GVL.Stop como .GVL.Comp que son el drenado y la pausa respectivamente deben estar cerrados (botones sin oprimir) para que el sistema prosiga con normalidad, en caso de que el drenado se oprima se reinicia el proceso y el de la pausa lo mantiene en ese estado (por eso se ven estas condiciones en ambos lados del temporizador TON).
+**Condiciones de activación:** Es igual a la etapa previa, pero depende de que la bobina de set .GVL.Med ya esté activa para continuar. Tanto .GVL.Stop como .GVL.Comp que son el drenado y la pausa respectivamente deben estar cerrados (botones sin oprimir) para que el sistema prosiga con normalidad, en caso de que el drenado se oprima se reinicia el proceso y el de la pausa lo mantiene en ese estado (por eso se ven estas condiciones en ambos lados del temporizador TON).
 Temporizador: El temporizador TON llamado .GVL.TimeTres controla el paso final.
 Condiciones finales: Cuando el temporizador llega a su tiempo definido, la señal .GVL.Todo se activa, lo que indica que el proceso ha completado la etapa de llenado total.
 
 Quinta sección: Reinicio de "(.GVL.Llena)" [Linea 4]
 
-Condiciones de activación: Al igual que .GVL.Todo, pero en este caso este tiene la función de reiniciar las compuertas para que se cierren en el momento que se alcancen los 15cm.
+**Condiciones de activación:** Al igual que .GVL.Todo, pero en este caso este tiene la función de reiniciar las compuertas para que se cierren en el momento que se alcancen los 15cm.
 Temporizador: El temporizador TON llamado .GVL.TimeTres controla el paso final.
 Condiciones finales: Cuando el temporizador llega a su tiempo definido, la señal .GVL.Llena se reinicia cerrando las compuertas para no gasta agua.
 
