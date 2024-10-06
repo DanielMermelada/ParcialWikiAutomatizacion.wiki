@@ -6,7 +6,7 @@ El desarrollo de CODESYS se rige por el diagrama de lógica desarrollado que se 
 
 ![imagen](https://github.com/user-attachments/assets/1e39f333-ed32-4c97-9b98-1184d08a7465)
 
-_Para la explicación se dividirá en las distintas bobinas tipo set de salida que hay en la lógica._
+_Para la explicación se dividirá en las distintas bobinas tipo set de salida y líneas que hay en la lógica._
 
 Primera sección: Inicio del sistema (.GVL.Llena) [Linea 1]
 
