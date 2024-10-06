@@ -53,5 +53,13 @@ Para mostrar al gerente el llenado de los surcos de diseñaron un total de 4 est
 
 ![imagen](https://github.com/user-attachments/assets/a4d68bdb-45fc-4f9e-90fa-707767a43e8f)
 
-**4. Animación de río:**
-Para la condición de la altura del río (80cm) se ha creado una animación, medidor y LED de activación que se activan con la variable de .GVL.Rio, la animación muestra el estado del rio y da una representación clara de cuando supera el umbral mínimo.
+**4. Animación de drain (Reinicio):**
+Para reiniciar el sistema se ha implementado el sistema de drenado que vuelve a iniciar el nivel de los surcos para permitir volver a iniciar, este sistema tiene una animación de drenado de agua que se activa al oprimir el botón de .GVL.Stop.
+
+**Drenado apagado:**
+
+![imagen](https://github.com/user-attachments/assets/90088cef-3736-4b1c-bbc1-68dbe3c2e1e4)
+
+**Drenado encendido:**
+
+![imagen](https://github.com/user-attachments/assets/b07394a3-b887-4af7-aea2-1db7add170b2)
