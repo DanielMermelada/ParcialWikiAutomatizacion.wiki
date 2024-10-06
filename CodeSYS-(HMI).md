@@ -19,5 +19,17 @@ Para las compuertas se ha realizado una animación de apertura y cierre dependie
 
 ![imagen](https://github.com/user-attachments/assets/4ab9ce6b-9e11-452d-b003-bc39d10d1442)
 
-**2. Animación de compuertas y LEDs:**
-Para las compuertas se ha realizado una animación de apertura y cierre dependiente de las variables .GVL.Llena y .GVL.Rio, que aseguran que no estén abiertas por error en caso de que el río no cumpla con las condiciones y que no se mantengan abiertas tras estar lleno el surco.
+**2. Animación de río:**
+Para la condición de la altura del río (80cm) se ha creado una animación, medidor y LED de activación que se activan con la variable de .GVL.Rio.
+
+**Animación de río seco:**
+
+![imagen](https://github.com/user-attachments/assets/17f199f9-0fa2-4d2b-b02c-77f0cabba98a)
+
+**Animación de río lleno:**
+
+![imagen](https://github.com/user-attachments/assets/5e68d5d1-5f45-48d9-a373-f88be6846bcc)
+
+**Variables:**
+
+![imagen](https://github.com/user-attachments/assets/3a85ff1a-f83c-4b19-b952-419c67877bb4)
