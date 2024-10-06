@@ -20,7 +20,7 @@ Para las compuertas se ha realizado una animación de apertura y cierre dependie
 ![imagen](https://github.com/user-attachments/assets/4ab9ce6b-9e11-452d-b003-bc39d10d1442)
 
 **2. Animación de río:**
-Para la condición de la altura del río (80cm) se ha creado una animación, medidor y LED de activación que se activan con la variable de .GVL.Rio.
+Para la condición de la altura del río (80cm) se ha creado una animación, medidor y LED de activación que se activan con la variable de .GVL.Rio, la animación muestra el estado del rio y da una representación clara de cuando supera el umbral mínimo.
 
 **Animación de río seco:**
 
