@@ -54,7 +54,7 @@ Para mostrar al gerente el llenado de los surcos de diseñaron un total de 4 est
 ![imagen](https://github.com/user-attachments/assets/a4d68bdb-45fc-4f9e-90fa-707767a43e8f)
 
 **4. Animación de drain (Reinicio):**
-Para reiniciar el sistema se ha implementado el sistema de drenado que vuelve a iniciar el nivel de los surcos para permitir volver a iniciar, este sistema tiene una animación de drenado de agua que se activa al oprimir el botón de .GVL.Stop.
+Para reiniciar el sistema se ha implementado el sistema de drenado que vuelve a iniciar el nivel de los surcos para permitir volver a iniciar, este sistema tiene una animación de drenado de agua y un LED que se activan al oprimir el botón de .GVL.Stop.
 
 **Drenado apagado:**
 
@@ -63,3 +63,21 @@ Para reiniciar el sistema se ha implementado el sistema de drenado que vuelve a 
 **Drenado encendido:**
 
 ![imagen](https://github.com/user-attachments/assets/b07394a3-b887-4af7-aea2-1db7add170b2)
+
+**6. LEDs de errores:**
+También se han definido dos LEDs rojos que notifican de comportamientos no deseados (que igualmente son controlados), estos corresponden a intentar llenar cuando río no tiene nivel suficiente (lo que cierra las compuertas en pleno proceso y notifica) y a intentar llenar los surcos sobre los 15cm máximos (cosa que no permite abrir las compuertas.
+
+**Sin errores:**
+
+![imagen](https://github.com/user-attachments/assets/b4c05ee2-3d48-4286-9bb0-6cd58e799e43)
+
+**Sin error de río vacío:**
+
+![imagen](https://github.com/user-attachments/assets/e9755cb9-fa4e-4993-b92d-1fc9f09c8e00)
+
+**Error de sobrellenado:**
+
+![imagen](https://github.com/user-attachments/assets/e86c7a70-25c3-4d82-bda7-7d3b7ccd01d9)
+
+**6. LEDs de errores:**
+También se han definido dos LEDs rojos que notifican de comportamientos no deseados (que igualmente son controlados), estos corresponden a intentar llenar cuando río no tiene nivel suficiente (lo que cierra las compuertas en pleno proceso y notifica) y a intentar llenar los surcos sobre los 15cm máximos (cosa que no permite abrir las compuertas.
