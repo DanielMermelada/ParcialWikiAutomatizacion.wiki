@@ -71,7 +71,7 @@ También se han definido dos LEDs rojos que notifican de comportamientos no dese
 
 ![imagen](https://github.com/user-attachments/assets/b4c05ee2-3d48-4286-9bb0-6cd58e799e43)
 
-**Sin error de río vacío:**
+**Error de río vacío:**
 
 ![imagen](https://github.com/user-attachments/assets/e9755cb9-fa4e-4993-b92d-1fc9f09c8e00)
 
@@ -79,5 +79,13 @@ También se han definido dos LEDs rojos que notifican de comportamientos no dese
 
 ![imagen](https://github.com/user-attachments/assets/e86c7a70-25c3-4d82-bda7-7d3b7ccd01d9)
 
-**6. LEDs de errores:**
-También se han definido dos LEDs rojos que notifican de comportamientos no deseados (que igualmente son controlados), estos corresponden a intentar llenar cuando río no tiene nivel suficiente (lo que cierra las compuertas en pleno proceso y notifica) y a intentar llenar los surcos sobre los 15cm máximos (cosa que no permite abrir las compuertas.
+**7. Botón de pausa/stop:**
+Para pausar el proceso se ha creado un botón de stop que modifica .GVL.Comp, esta se encuentra representada por una animación con el ícono de pausa y play.
+
+**Error de sobrellenado:**
+
+![imagen](https://github.com/user-attachments/assets/7ff3bc74-70bd-44b8-9aee-972a40bb03bc)
+
+**Error de sobrellenado:**
+
+![imagen](https://github.com/user-attachments/assets/84f44525-38e0-4378-8ba1-b8d252f06378)
